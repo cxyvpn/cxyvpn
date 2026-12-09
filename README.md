@@ -17,10 +17,7 @@
 
 所有正式安装包均提供公开 **SHA-256 校验值**，可与官网公布值交叉核验：
 
-| 平台 | 当前正式版 | 适用环境 | GitHub 备用直链 | 发布说明与校验 |
-| --- | --- | --- | --- | --- |
-| **Windows** | `v0.4.75` | Windows 10 / 11 (x64) | [下载 Windows 安装包](https://github.com/cxyvpn/OrangeStarVPN-Releases/releases/download/windows-v0.4.75/OrangeStarVPN-0.4.75-Windows-Setup.exe) | [Release 页面](https://github.com/cxyvpn/OrangeStarVPN-Releases/releases/tag/windows-v0.4.75) |
-| **Android** | `v0.2.80` | Android 8.0+ (ARM64) | [下载 Android 安装包](https://github.com/cxyvpn/OrangeStarVPN-Releases/releases/download/android-v0.2.80/OrangeStarVPN-0.2.80-Android-arm64.apk) | [Release 页面](https://github.com/cxyvpn/OrangeStarVPN-Releases/releases/tag/android-v0.2.80) |
+请访问官方主站 https://cxylink.com 获取最新正式版 Windows / Android 客户端（自动同步最新版本与校验值）
 
 - 完整版本表、SHA-256 校验方法与常见问题（FAQ）请见官方发布仓库：[**cxyvpn/OrangeStarVPN-Releases**](https://github.com/cxyvpn/OrangeStarVPN-Releases)
 
@@ -28,8 +25,9 @@
 
 ## 官方触点
 
-- **主站官网**：https://cxyvpn.com
-- **备用官网**：https://mobile.cxyvpn.com
+- **主站官网**：https://cxylink.com
+
+- **防失联邮箱（发任意邮件自动获取最新入口）**: cxylink@outlook.com
 - **官方下载仓**：https://github.com/cxyvpn/OrangeStarVPN-Releases
 - **Telegram 官方频道**：https://t.me/cxaiulove
 - **官方 X（Twitter）**：https://x.com/cxyvpn
